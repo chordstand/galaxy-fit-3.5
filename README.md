@@ -24,7 +24,7 @@
 | 내맘대로 Fit 3 (폰 앱) | v2.7.19 | 펌웨어 v1.5.6과 폰트 파일 내장, 올인원 설치 앱 |
 | 한글 폰트 파일 | kofont-28px-v2 | 전 음절 11,172자, 28px |
 
-이전 실기기 확인 완료 세트였던 펌웨어 v1.4.1 + 내맘대로 Fit 3 v2.7.5에서 폰트 체인과 스크린샷, 커스텀 앱 진입을 손본 것이 v1.5.4이고, v1.5.5는 애니메이션 단계 표기를 바로잡고 전환마다 설정 파일을 열던 것을 캐시로 바꿨고, v1.5.6은 키보드 테스트 앱의 '끔' 글자 깨짐을 고친 것입니다. 폰 앱 v2.7.18는 자산 암호화·난독화, 워치페이스 안전 검사, 벡터 지도 MVP를 포함합니다.
+이전 실기기 확인 완료 세트였던 펌웨어 v1.4.1 + 내맘대로 Fit 3 v2.7.5에서 폰트 체인과 스크린샷, 커스텀 앱 진입을 손본 것이 v1.5.4이고, v1.5.5는 애니메이션 단계 표기를 바로잡고 전환마다 설정 파일을 열던 것을 캐시로 바꿨고, v1.5.6은 키보드 테스트 앱의 '끔' 글자 깨짐을 고친 것입니다. 폰 앱 v2.7.18는 자산 암호화·난독화, 워치페이스 안전 검사를 포함합니다.
 
 ## 주요 기능
 
@@ -138,7 +138,7 @@ Stock Fit3 only lets you pick from canned quick replies, so typing the sentence 
 | My Fit 3 companion app (내맘대로 Fit 3) | v2.7.19 | Embeds firmware v1.5.6 and the font file; all-in-one installer |
 | Hangul font file | kofont-28px-v2 | All 11,172 syllables at 28px |
 
-v1.5.4 built on the previously device-confirmed set (firmware v1.4.1 + companion app v2.7.5), reworking the font chain, screenshots, and custom-app entry; v1.5.5 corrected the animation level labels and cached the level instead of opening the settings file on every transition; v1.5.6 fixes a broken '끔' (off) glyph in the keyboard test app. Companion app v2.7.18 adds asset encryption/obfuscation, watchface safety checks, and a vector-map MVP.
+v1.5.4 built on the previously device-confirmed set (firmware v1.4.1 + companion app v2.7.5), reworking the font chain, screenshots, and custom-app entry; v1.5.5 corrected the animation level labels and cached the level instead of opening the settings file on every transition; v1.5.6 fixes a broken '끔' (off) glyph in the keyboard test app. Companion app v2.7.18 adds asset encryption/obfuscation, and watchface safety checks.
 
 ## Features
 
