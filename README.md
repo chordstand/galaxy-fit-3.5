@@ -135,7 +135,7 @@ Stock Fit3 only lets you pick from canned quick replies, so typing the sentence 
 | Component | Version | Status |
 |---|---|---|
 | Custom firmware | v1.5.6 | Latest build. Not yet checked on a real device (v1.5.4 was reported device-checked complete on 2026-12-22, item-level results not separately recorded) |
-| My Fit 3 companion app (내맘대로 Fit 3) | v2.7.18 | Embeds firmware v1.5.6 and the font file; all-in-one installer |
+| My Fit 3 companion app (내맘대로 Fit 3) | v2.7.19 | Embeds firmware v1.5.6 and the font file; all-in-one installer |
 | Hangul font file | kofont-28px-v2 | All 11,172 syllables at 28px |
 
 v1.5.4 built on the previously device-confirmed set (firmware v1.4.1 + companion app v2.7.5), reworking the font chain, screenshots, and custom-app entry; v1.5.5 corrected the animation level labels and cached the level instead of opening the settings file on every transition; v1.5.6 fixes a broken '끔' (off) glyph in the keyboard test app. Companion app v2.7.18 adds asset encryption/obfuscation, watchface safety checks, and a vector-map MVP.
@@ -192,7 +192,7 @@ The stock font only covers common syllables, so syllables like 핏, 쵸, and 곱
 
 ## Phone app
 
-### My Fit 3 (내맘대로 Fit 3, phone app v2.7.18)
+### My Fit 3 (내맘대로 Fit 3, phone app v2.7.19)
 
 One app for install/update, photos, symbols, and watchfaces. It embeds the firmware and font file, so updating is a single-button flow.
 
