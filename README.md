@@ -21,7 +21,7 @@
 | 구성 | 버전 | 상태 |
 |---|---|---|
 | 커스텀 펌웨어 | v1.5.6 | 최신 준비본. 실기기 확인 전 (v1.5.4는 2026-12-22 실기기 확인 완료 보고를 받음, 항목별 결과는 별도 기록 없음) |
-| 내맘대로 Fit 3 (폰 앱) | v2.7.18 | 펌웨어 v1.5.6과 폰트 파일 내장, 올인원 설치 앱 |
+| 내맘대로 Fit 3 (폰 앱) | v2.7.19 | 펌웨어 v1.5.6과 폰트 파일 내장, 올인원 설치 앱 |
 | 한글 폰트 파일 | kofont-28px-v2 | 전 음절 11,172자, 28px |
 
 이전 실기기 확인 완료 세트였던 펌웨어 v1.4.1 + 내맘대로 Fit 3 v2.7.5에서 폰트 체인과 스크린샷, 커스텀 앱 진입을 손본 것이 v1.5.4이고, v1.5.5는 애니메이션 단계 표기를 바로잡고 전환마다 설정 파일을 열던 것을 캐시로 바꿨고, v1.5.6은 키보드 테스트 앱의 '끔' 글자 깨짐을 고친 것입니다. 폰 앱 v2.7.18는 자산 암호화·난독화, 워치페이스 안전 검사, 벡터 지도 MVP를 포함합니다.
@@ -78,7 +78,7 @@
 
 ## 폰 앱
 
-### 내맘대로 Fit 3 (폰 앱, v2.7.18)
+### 내맘대로 Fit 3 (폰 앱, v2.7.19)
 
 설치·업데이트·사진·기호·워치페이스를 한 앱에 합친 전용 앱입니다. 펌웨어와 폰트 파일을 내장하고 있어, 업데이트는 버튼 하나로 이어집니다.
 
@@ -92,13 +92,13 @@
 
 펌웨어·폰트·밴드 앱을 내장한 올인원 설치 앱을 [Releases](https://github.com/chordstand/galaxy-fit-3.5/releases)에서 받을 수 있습니다.
 
-- 파일: `myfit3-v2.7.18.apk` (내맘대로 Fit 3 v2.7.18, 펌웨어 v1.5.6 내장)
-- SHA-256: `63415827b13ed78aa8959dfd38c5cb530f84b1699e9fc0fba481cc9dfd77c9f2`
+- 파일: `myfit3-v2.7.19.apk` (내맘대로 Fit 3 v2.7.19, 펌웨어 v1.5.6 내장)
+- SHA-256: `4d303b4b8020bf455810d322d0d00544463546f8d9162fa20f46e1aa6cb86415`
 - **실기기 확인 전** 준비본입니다. 제가 쓰는 기기(순정 펌웨어 R390XXU0AZA3 기준)에서만 확인해 왔고, 다른 펌웨어 버전에서는 동작을 보장하지 않습니다.
 
 ### 사용법
 
-1. Releases에서 `myfit3-v2.7.18.apk`를 받아 폰에 설치합니다. 이미 앱이 있으면 삭제하지 말고 위에 덮어 설치하세요.
+1. Releases에서 `myfit3-v2.7.19.apk`를 받아 폰에 설치합니다. 이미 앱이 있으면 삭제하지 말고 위에 덮어 설치하세요.
 2. 밴드 충전 50% 이상, 폰과 밴드를 가까이 두고 Galaxy Wearable 앱을 완전히 종료합니다.
 3. 밴드 설정 맨 아래에서 **'전송 허용 끔'** 행을 누릅니다. '켬'으로 바뀌고 5분만 열리니 바로 다음 단계로 가세요.
 4. 내맘대로 Fit 3 앱을 열어 밴드를 선택하고 **업데이트** 메뉴에서 체크 항목을 전부 체크한 뒤 **버튼 하나로 업데이트 시작**을 누릅니다. 폰트·펌웨어 전송과 읽어확인, 설치(밴드 재시작, 몇 분)까지 자동 진행됩니다. 설치 중에는 밴드를 건드리지 마세요.
@@ -206,13 +206,13 @@ One app for install/update, photos, symbols, and watchfaces. It embeds the firmw
 
 The all-in-one installer app, with firmware, font, and band apps embedded, is available from [Releases](https://github.com/chordstand/galaxy-fit-3.5/releases).
 
-- File: `myfit3-v2.7.18.apk` (My Fit 3 v2.7.18, firmware v1.5.6 embedded)
-- SHA-256: `63415827b13ed78aa8959dfd38c5cb530f84b1699e9fc0fba481cc9dfd77c9f2`
+- File: `myfit3-v2.7.19.apk` (My Fit 3 v2.7.19, firmware v1.5.6 embedded)
+- SHA-256: `4d303b4b8020bf455810d322d0d00544463546f8d9162fa20f46e1aa6cb86415`
 - This build is **not yet checked on a real device**. It has only been developed against my own band (stock firmware R390XXU0AZA3); other firmware versions are not guaranteed to work.
 
 ### How to use
 
-1. Download `myfit3-v2.7.18.apk` from Releases and install it on your phone. If the app is already installed, install over it — do not uninstall first.
+1. Download `myfit3-v2.7.19.apk` from Releases and install it on your phone. If the app is already installed, install over it — do not uninstall first.
 2. Charge the band above 50%, keep phone and band close, and fully close the Galaxy Wearable app.
 3. Tap the **'전송 허용 끔'** (allow transfer: off) row at the bottom of the band's Settings. It switches to on and stays open for 5 minutes, so move to the next step right away.
 4. Open My Fit 3, select your band, open the **업데이트** (update) menu, tick every checkbox, and tap **버튼 하나로 업데이트 시작** (start one-button update). Font/firmware transfer, read-back checks, and installation (band restart, a few minutes) run automatically. Do not touch the band while it installs.
