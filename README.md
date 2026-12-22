@@ -4,7 +4,7 @@
 
 순정 Fit3는 빠른 답장 문구를 고르는 방식이라 원하는 문장을 그 자리에서 쓰기 어렵습니다. 그래서 천지인 한글 키보드를 직접 만들고, 매일 쓰면서 아쉬웠던 부분들을 하나씩 붙였습니다. 전 음절 한글 폰트, 스크린샷, 커스텀 앱 슬롯, 애니메이션 단축, 기호 매핑, 그리고 전송을 평소에는 막아 두는 보안 모드까지요.
 
-> ⚠️ 개인 사용 목적의 실험 프로젝트입니다. Samsung 공식 펌웨어가 아니며, Samsung 순정 펌웨어를 재배포하지 않습니다. 이 저장소는 소개와 사진만 게시합니다. 설치 과정에서 벽돌이 될 위험이 있고, 그 책임은 설치한 본인에게 있습니다.
+> ⚠️ 개인 사용 목적의 실험 프로젝트입니다. Samsung 공식 펌웨어가 아니며, Samsung 순정 펌웨어를 재배포하지 않습니다. 올인원 설치 앱(펌웨어 내장)은 [Releases](https://github.com/chordstand/galaxy-fit-3.5/releases)에서 받을 수 있습니다. 설치 과정에서 벽돌이 될 위험이 있고, 그 책임은 설치한 본인에게 있습니다.
 
 ## 사진
 
@@ -20,11 +20,11 @@
 
 | 구성 | 버전 | 상태 |
 |---|---|---|
-| 커스텀 펌웨어 | v1.5.5 | 최신 준비본. 실기기 확인 전 (v1.5.4는 2026-12-22 실기기 확인 완료 보고를 받음, 항목별 결과는 별도 기록 없음) |
-| 내맘대로 Fit 3 (폰 앱) | v2.7.11 | 펌웨어 v1.5.5와 폰트 파일 내장 |
+| 커스텀 펌웨어 | v1.5.6 | 최신 준비본. 실기기 확인 전 (v1.5.4는 2026-12-22 실기기 확인 완료 보고를 받음, 항목별 결과는 별도 기록 없음) |
+| 내맘대로 Fit 3 (폰 앱) | v2.7.15 | 펌웨어 v1.5.6과 폰트 파일 내장, 올인원 설치 앱 |
 | 한글 폰트 파일 | kofont-28px-v2 | 전 음절 11,172자, 28px |
 
-이전 실기기 확인 완료 세트였던 펌웨어 v1.4.1 + 내맘대로 Fit 3 v2.7.5에서 폰트 체인과 스크린샷, 커스텀 앱 진입을 손본 것이 v1.5.4이고, v1.5.5는 애니메이션 단계 표기를 바로잡고 전환마다 설정 파일을 열던 것을 캐시로 바꾼 것입니다.
+이전 실기기 확인 완료 세트였던 펌웨어 v1.4.1 + 내맘대로 Fit 3 v2.7.5에서 폰트 체인과 스크린샷, 커스텀 앱 진입을 손본 것이 v1.5.4이고, v1.5.5는 애니메이션 단계 표기를 바로잡고 전환마다 설정 파일을 열던 것을 캐시로 바꿨고, v1.5.6은 키보드 테스트 앱의 '끔' 글자 깨짐을 고친 것입니다. 폰 앱 v2.7.15는 자산 암호화·난독화, 워치페이스 안전 검사, 벡터 지도 MVP를 포함합니다.
 
 ## 주요 기능
 
@@ -78,7 +78,7 @@
 
 ## 폰 앱
 
-### 내맘대로 Fit 3 (폰 앱, v2.7.11)
+### 내맘대로 Fit 3 (폰 앱, v2.7.15)
 
 설치·업데이트·사진·기호·워치페이스를 한 앱에 합친 전용 앱입니다. 펌웨어와 폰트 파일을 내장하고 있어, 업데이트는 버튼 하나로 이어집니다.
 
@@ -88,25 +88,29 @@
 - **기호**: 기호 페이지 12칸 매핑 편집·전송 (밴드에서 깨지는 문자는 입력 단계에서 차단)
 - **워치페이스**: 편집기와 현재 워치페이스 백업. 홈 화면 적용은 아직 실기기 확인이 끝나지 않은 실험 기능입니다.
 
-## 설치 개요
+## 다운로드와 설치 (올인원)
 
-> 이 저장소는 소개와 사진만 게시합니다. 펌웨어 파일과 앱은 배포하지 않습니다.
+펌웨어·폰트·밴드 앱을 내장한 올인원 설치 앱을 [Releases](https://github.com/chordstand/galaxy-fit-3.5/releases)에서 받을 수 있습니다.
 
-개인 설치 흐름은 대략 이렇습니다.
+- 파일: `myfit3-v2.7.15.apk` (내맘대로 Fit 3 v2.7.15, 펌웨어 v1.5.6 내장)
+- SHA-256: `a296631f4d8a989da9ad3d44568a6e0baebbdfeefd9d3c969fd4e728863b5715`
+- **실기기 확인 전** 준비본입니다. 제가 쓰는 기기(순정 펌웨어 R390XXU0AZA3 기준)에서만 확인해 왔고, 다른 펌웨어 버전에서는 동작을 보장하지 않습니다.
 
-1. 폰에 내맘대로 Fit 3 앱 설치 (기존 앱 위에 덮어 설치)
-2. 밴드 충전 50% 이상, Galaxy Wearable 앱 완전 종료
-3. 밴드 설정 맨 아래에서 **'전송 허용 켬'** 누르기 (5분만 열림)
-4. 앱에서 업데이트 시작 — 폰트·펌웨어 전송과 읽어확인, 설치까지 자동 진행
-5. 밴드 화면이 돌아오면 '전송 허용 켬'을 다시 눌러 버전 확인과 앱 설치 마무리
-6. 답장 키보드, 커스텀 앱 목록, 스크린샷을 실기기에서 확인
+### 사용법
 
-첫 설치 때는 공장 초기화가 필요합니다. 업데이트는 공장 초기화 없이 진행합니다.
+1. Releases에서 `myfit3-v2.7.15.apk`를 받아 폰에 설치합니다. 이미 앱이 있으면 삭제하지 말고 위에 덮어 설치하세요.
+2. 밴드 충전 50% 이상, 폰과 밴드를 가까이 두고 Galaxy Wearable 앱을 완전히 종료합니다.
+3. 밴드 설정 맨 아래에서 **'전송 허용 끔'** 행을 누릅니다. '켬'으로 바뀌고 5분만 열리니 바로 다음 단계로 가세요.
+4. 내맘대로 Fit 3 앱을 열어 밴드를 선택하고 **업데이트** 메뉴에서 체크 항목을 전부 체크한 뒤 **버튼 하나로 업데이트 시작**을 누릅니다. 폰트·펌웨어 전송과 읽어확인, 설치(밴드 재시작, 몇 분)까지 자동 진행됩니다. 설치 중에는 밴드를 건드리지 마세요.
+5. 밴드 화면이 돌아오면 설정 맨 아래 '전송 허용 끔' 행을 다시 누릅니다. 앱이 버전 마커 확인, 폰트 재확인, 밴드 앱 설치까지 이어서 마무리합니다. 앱이 기다리다 멈춰 있으면 **'전송 허용 켰어요 · 폰트 확인+앱 설치 계속'** 버튼을 누르세요.
+6. 앱에 완료 문구가 뜨면 답장 키보드, 커스텀 앱 목록, 스크린샷을 밴드에서 확인합니다. 어느 단계든 실패하면 앱이 완료라고 표시하지 않고 멈추니, 그 문구를 확인하고 전송 허용을 다시 켠 뒤 재시도하세요.
+
+첫 설치 때는 공장 초기화가 필요합니다(데이터가 지워집니다). 이미 갤럭시 핏 3.5를 쓰고 있으면 공장 초기화 없이 업데이트로 진행합니다.
 
 ## 주의사항
 
 - **벽돌 위험이 있습니다.** 펌웨어를 건드리는 작업이라 잘못되면 밴드가 켜지지 않을 수 있습니다. 복구 경로를 확인하기 전에는 시작하지 마세요.
-- **개인 사용 전제입니다.** Samsung 공식 제품이 아니고, 순정 펌웨어를 재배포하지 않습니다. 빌드에는 본인이 확보한 순정 패키지가 필요합니다.
+- **개인 사용 전제입니다.** Samsung 공식 제품이 아니며, 설치는 본인 기기에서 본인 책임으로 하세요.
 - **백업 먼저**: 건강 데이터 동기화, 현재 펌웨어 버전 확인, 충전 50% 이상을 권장합니다.
 - 키보드 같은 펌웨어 기능은 부분 패치가 안 돼서, 바꿀 때마다 전체 펌웨어(약 18MB)를 다시 올려야 합니다. 그래서 변경은 묶어서 반영합니다.
 - 지원 범위는 제가 쓰는 기기와 펌웨어 버전을 기준으로 확인한 것까지입니다. 다른 버전에서는 동작을 보장하지 않습니다.
@@ -124,17 +128,17 @@ Fit3는 가볍고 배터리가 오래가서 매일 차기 좋은데, 답장만�
 
 Stock Fit3 only lets you pick from canned quick replies, so typing the sentence you actually want is hard. I built a Cheonjiin Korean keyboard for it, then kept adding the things I missed in daily use: a full Hangul font, screenshots, a custom-app slot, animation shortening, symbol mapping, and a security mode that keeps the file-transfer channel closed by default.
 
-> ⚠️ This is an experimental project for personal use. It is not official Samsung firmware, and no stock Samsung firmware is redistributed. This repository publishes an introduction and photos only. Flashing can brick your band, and that risk is yours.
+> ⚠️ This is an experimental project for personal use. It is not official Samsung firmware, and no stock Samsung firmware is redistributed. The all-in-one installer app (firmware embedded) is available from [Releases](https://github.com/chordstand/galaxy-fit-3.5/releases). Flashing can brick your band, and that risk is yours.
 
 ## Current versions
 
 | Component | Version | Status |
 |---|---|---|
-| Custom firmware | v1.5.5 | Latest build. Not yet checked on a real device (v1.5.4 was reported device-checked complete on 2026-12-22, item-level results not separately recorded) |
-| My Fit 3 companion app (내맘대로 Fit 3) | v2.7.11 | Embeds firmware v1.5.5 and the font file |
+| Custom firmware | v1.5.6 | Latest build. Not yet checked on a real device (v1.5.4 was reported device-checked complete on 2026-12-22, item-level results not separately recorded) |
+| My Fit 3 companion app (내맘대로 Fit 3) | v2.7.15 | Embeds firmware v1.5.6 and the font file; all-in-one installer |
 | Hangul font file | kofont-28px-v2 | All 11,172 syllables at 28px |
 
-v1.5.4 built on the previously device-confirmed set (firmware v1.4.1 + companion app v2.7.5), reworking the font chain, screenshots, and custom-app entry; v1.5.5 corrects the animation level labels and caches the level instead of opening the settings file on every transition.
+v1.5.4 built on the previously device-confirmed set (firmware v1.4.1 + companion app v2.7.5), reworking the font chain, screenshots, and custom-app entry; v1.5.5 corrected the animation level labels and cached the level instead of opening the settings file on every transition; v1.5.6 fixes a broken '끔' (off) glyph in the keyboard test app. Companion app v2.7.15 adds asset encryption/obfuscation, watchface safety checks, and a vector-map MVP.
 
 ## Features
 
@@ -188,7 +192,7 @@ The stock font only covers common syllables, so syllables like 핏, 쵸, and 곱
 
 ## Phone app
 
-### My Fit 3 (내맘대로 Fit 3, phone app v2.7.11)
+### My Fit 3 (내맘대로 Fit 3, phone app v2.7.15)
 
 One app for install/update, photos, symbols, and watchfaces. It embeds the firmware and font file, so updating is a single-button flow.
 
@@ -198,25 +202,29 @@ One app for install/update, photos, symbols, and watchfaces. It embeds the firmw
 - **Symbols**: edit and send the 12-slot symbol mapping (characters that break on the band are blocked at input).
 - **Watchfaces**: an editor and current-watchface backup. Applying to the home screen is still experimental and not fully device-verified.
 
-## Installation overview
+## Download and installation (all-in-one)
 
-> This repository publishes an introduction and photos only. Firmware files and apps are not distributed here.
+The all-in-one installer app, with firmware, font, and band apps embedded, is available from [Releases](https://github.com/chordstand/galaxy-fit-3.5/releases).
 
-The personal install flow looks roughly like this:
+- File: `myfit3-v2.7.15.apk` (My Fit 3 v2.7.15, firmware v1.5.6 embedded)
+- SHA-256: `a296631f4d8a989da9ad3d44568a6e0baebbdfeefd9d3c969fd4e728863b5715`
+- This build is **not yet checked on a real device**. It has only been developed against my own band (stock firmware R390XXU0AZA3); other firmware versions are not guaranteed to work.
 
-1. Install the My Fit 3 app on the phone (over the existing app, don't uninstall).
-2. Charge the band above 50% and fully close the Galaxy Wearable app.
-3. Tap **'전송 허용 켬'** at the bottom of the band's Settings (opens for 5 minutes).
-4. Start the update in the app — font/firmware transfer, read-back checks, and install run automatically.
-5. When the band screen returns, enable transfer again to finish version verification and app installation.
-6. Check the reply keyboard, custom-app list, and screenshots on the real device.
+### How to use
 
-First-time installation requires a factory reset. Updates do not.
+1. Download `myfit3-v2.7.15.apk` from Releases and install it on your phone. If the app is already installed, install over it — do not uninstall first.
+2. Charge the band above 50%, keep phone and band close, and fully close the Galaxy Wearable app.
+3. Tap the **'전송 허용 끔'** (allow transfer: off) row at the bottom of the band's Settings. It switches to on and stays open for 5 minutes, so move to the next step right away.
+4. Open My Fit 3, select your band, open the **업데이트** (update) menu, tick every checkbox, and tap **버튼 하나로 업데이트 시작** (start one-button update). Font/firmware transfer, read-back checks, and installation (band restart, a few minutes) run automatically. Do not touch the band while it installs.
+5. When the band screen returns, tap the '전송 허용 끔' row at the bottom of Settings again. The app finishes version-marker verification, font re-check, and band-app installation. If the app is waiting, tap **'전송 허용 켰어요 · 폰트 확인+앱 설치 계속'**.
+6. When the app shows completion, check the reply keyboard, custom-app list, and screenshots on the band. If any step fails, the app stops instead of claiming completion — read its message, re-enable transfer permission, and retry.
+
+First-time installation requires a factory reset (data is erased). If you already run Galaxy Fit 3.5, update without a factory reset.
 
 ## Cautions
 
 - **Bricking risk.** This modifies firmware; a bad flash can leave the band unbootable. Don't start before you know your recovery path.
-- **Personal use only.** Not an official Samsung product, and no stock firmware is redistributed. Building requires a stock package you obtain yourself.
+- **Personal use only.** Not an official Samsung product; install on your own device at your own risk.
 - **Back up first**: sync health data, check your current firmware version, and charge above 50%.
 - Firmware features like the keyboard can't be patched partially — every change means re-uploading the full firmware (~18MB), so changes are batched.
 - Support covers only the device and firmware version I use and have checked. Other versions are not guaranteed to work.
